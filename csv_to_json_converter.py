@@ -10,3 +10,4 @@ class CsvToJsonConverter(CsvReader):
     def read_and_convert(self, csv_path, json_path):
         self.convert_to_json(csv_path, json_path)
         print(f"Дані з CSV конвертовано в JSON → {json_path}")
+
