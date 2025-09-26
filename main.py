@@ -40,3 +40,4 @@ if __name__ == "__main__":
     if len(sys.argv) >= 2:
         surname = sys.argv[1]
     run_with_default(surname_to_find=surname)
+
