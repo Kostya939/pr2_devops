@@ -19,3 +19,4 @@ class CsvReader(DataReader):
             with open(path, 'r', encoding='utf-8-sig') as f:
                 reader = csv.DictReader(f, delimiter=',')
                 return list(reader)
+
