@@ -14,3 +14,4 @@ class JsonReader(DataReader):
         print("Дані з JSON:")
         for row in data:
             print(row)
+
