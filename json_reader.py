@@ -15,3 +15,4 @@ class JsonReader(DataReader):
         for row in data:
             print(row)
 
+
