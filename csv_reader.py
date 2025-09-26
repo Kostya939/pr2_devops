@@ -20,3 +20,4 @@ class CsvReader(DataReader):
                 reader = csv.DictReader(f, delimiter=',')
                 return list(reader)
 
+
